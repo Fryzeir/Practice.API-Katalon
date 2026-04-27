@@ -1,0 +1,19 @@
+# Katalon Studio & Eclipse
+.metadata/
+.settings/
+.katalon/
+bin/
+Libs/
+Reports/
+Checkpoints/
+TestCases/
+ObjectRepository/
+Profiles/
+Include/
+.classpath
+.project
+*.log
+# Cache & System
+bin/
+target/
+.git/
